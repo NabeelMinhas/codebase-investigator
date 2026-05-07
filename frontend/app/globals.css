@@ -1,0 +1,40 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b1020;
+  --panel: #141b31;
+  --panel-alt: #0f1527;
+  --text: #eef2ff;
+  --muted: #9cabd1;
+  --accent: #61a0ff;
+  --caution: #f7b955;
+  --fail: #ff6d6d;
+  --pass: #66d18f;
+  --border: #243151;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}
